@@ -3,6 +3,12 @@
 
 #include <stdlib.h>
 
+typedef enum boolean
+{
+    true,
+    false
+} t_boolean;
+
 typedef struct node
 {
     void *value;
